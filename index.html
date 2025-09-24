@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Culture Profile Cards</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .culture-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border-top: 8px solid;
+            page-break-inside: avoid;
+        }
+        
+        .safety-first {
+            border-top-color: #27ae60;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fff8 100%);
+        }
+        
+        .profit-driven {
+            border-top-color: #3498db;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f8ff 100%);
+        }
+        
+        .community-focused {
+            border-top-color: #e74c3c;
+            background: linear-gradient(135deg, #ffffff 0%, #fff8f8 100%);
+        }
+        
+        .innovation-solutions {
+            border-top-color: #9b59b6;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f0ff 100%);
+        }
+        
+        .card h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .safety-first h2 { color: #27ae60; }
+        .profit-driven h2 { color: #3498db; }
+        .community-focused h2 { color: #e74c3c; }
+        .innovation-solutions h2 { color: #9b59b6; }
+        
+        .company-motto {
+            text-align: center;
+            font-style: italic;
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 15px;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            border-left: 4px solid;
+            padding-left: 15px;
+        }
+        
+        .safety-first .section h3 { border-left-color: #27ae60; }
+        .profit-driven .section h3 { border-left-color: #3498db; }
+        .community-focused .section h3 { border-left-color: #e74c3c; }
+        .innovation-solutions .section h3 { border-left-color: #9b59b6; }
+        
+        .section p {
+            line-height: 1.6;
+            color: #34495e;
+            margin-bottom: 10px;
+        }
+        
+        .values-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .values-list li {
+            margin-bottom: 8px;
+            padding: 8px;
+            background: rgba(255,255,255,0.7);
+            border-radius: 5px;
+            border-left: 3px solid;
+        }
+        
+        .safety-first .values-list li { border-left-color: #27ae60; }
+        .profit-driven .values-list li { border-left-color: #3498db; }
+        .community-focused .values-list li { border-left-color: #e74c3c; }
+        .innovation-solutions .values-list li { border-left-color: #9b59b6; }
+        
+        .decision-framework {
+            background: rgba(0,0,0,0.05);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        
+        .crisis-questions {
+            background: rgba(255,255,255,0.8);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .crisis-questions h4 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        
+        .crisis-questions ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .crisis-questions li {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        
+        <!-- Team 1: Safety-First Manufacturing Co. -->
+        <div class="culture-card safety-first">
+            <h2>🛡️ Safety-First Manufacturing Co.</h2>
+            <div class="company-motto">"People Before Profit, Always"</div>
+            
+            <div class="section">
+                <h3>Core Values</h3>
+                <ul class="values-list">
+                    <li><strong>Zero Harm:</strong> No injury or illness is acceptable</li>
+                    <li><strong>Proactive Safety:</strong> Prevent incidents before they happen</li>
+                    <li><strong>Employee Empowerment:</strong> Every worker can stop unsafe work</li>
+                    <li><strong>Community Protection:</strong> We are guardians of public safety</li>
+                    <li><strong>Transparency:</strong> Open about risks and safety measures</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Decision Framework</h3>
+                <div class="decision-framework">
+                    "What is the safest option for everyone involved?"
+                </div>
+                <p><strong>Primary Question:</strong> Does this decision protect people from harm?</p>
+                <p><strong>Secondary Questions:</strong></p>
+                <ul>
+                    <li>Have we considered all safety risks?</li>
+                    <li>Are we being overly cautious or appropriately careful?</li>
+                    <li>What would our employees' families want us to do?</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Trade-off Philosophy</h3>
+                <p>Willing to accept higher costs, production delays, and even negative publicity if it means ensuring maximum safety for employees and community members.</p>
+            </div>
+            
+            <div class="section">
+                <h3>Historical Approach</h3>
+                <p>Known for shutting down operations for minor safety concerns, investing heavily in safety equipment, and providing extensive safety training. Employees trust management to prioritize their wellbeing.</p>
+            </div>
+            
+            <div class="crisis-questions">
+                <h4>Crisis Decision Filters:</h4>
+                <ul>
+                    <li>Does this eliminate or reduce risk to people?</li>
+                    <li>Are we erring on the side of caution?</li>
+                    <li>Will employees feel protected and valued?</li>
+                    <li>Are we being proactive rather than reactive?</li>
+                    <li>Would we be proud to explain this decision to families?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Team 2: Profit-Driven Chemical Corp. -->
+        <div class="culture-card profit-driven">
+            <h2>💰 Profit-Driven Chemical Corp.</h2>
+            <div class="company-motto">"Maximize Shareholder Value"</div>
+            
+            <div class="section">
+                <h3>Core Values</h3>
+                <ul class="values-list">
+                    <li><strong>Financial Performance:</strong> Deliver consistent returns to investors</li>
+                    <li><strong>Operational Efficiency:</strong> Minimize costs while meeting standards</li>
+                    <li><strong>Competitive Advantage:</strong> Maintain market position</li>
+                    <li><strong>Legal Compliance:</strong> Meet but don't exceed requirements</li>
+                    <li><strong>Risk Management:</strong> Calculate and manage business risks</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Decision Framework</h3>
+                <div class="decision-framework">
+                    "What minimizes financial impact while meeting legal requirements?"
+                </div>
+                <p><strong>Primary Question:</strong> What's the most cost-effective solution that keeps us compliant?</p>
+                <p><strong>Secondary Questions:</strong></p>
+                <ul>
+                    <li>What are the potential lawsuit costs?</li>
+                    <li>How will this affect our stock price?</li>
+                    <li>Can we maintain operations and revenue?</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Trade-off Philosophy</h3>
+                <p>Balance safety and environmental concerns with business continuity needs. Willing to invest in solutions that provide good ROI and protect against major financial losses.</p>
+            </div>
+            
+            <div class="section">
+                <h3>Historical Approach</h3>
+                <p>Known for meeting regulatory requirements efficiently, managing crises to minimize business disruption, and making data-driven decisions based on cost-benefit analysis.</p>
+            </div>
+            
+            <div class="crisis-questions">
+                <h4>Crisis Decision Filters:</h4>
+                <ul>
+                    <li>What are the total financial implications?</li>
+                    <li>Are we meeting all legal obligations?</li>
+                    <li>How quickly can we resume normal operations?</li>
+                    <li>What's our exposure to lawsuits and penalties?</li>
+                    <li>Will this decision satisfy shareholders?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Team 3: Community-Focused Industries -->
+        <div class="culture-card community-focused">
+            <h2>🏘️ Community-Focused Industries</h2>
+            <div class="company-motto">"Good Neighbors, Responsible Citizens"</div>
+            
+            <div class="section">
+                <h3>Core Values</h3>
+                <ul class="values-list">
+                    <li><strong>Social Responsibility:</strong> We owe our success to the community</li>
+                    <li><strong>Transparent Communication:</strong> Honest, open dialogue with neighbors</li>
+                    <li><strong>Environmental Stewardship:</strong> Protect local environment</li>
+                    <li><strong>Community Partnership:</strong> Collaborate on local issues</li>
+                    <li><strong>Long-term Thinking:</strong> Build sustainable relationships</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Decision Framework</h3>
+                <div class="decision-framework">
+                    "What would our neighbors want us to do?"
+                </div>
+                <p><strong>Primary Question:</strong> How does this decision affect the people who live and work around us?</p>
+                <p><strong>Secondary Questions:</strong></p>
+                <ul>
+                    <li>Are we being a responsible neighbor?</li>
+                    <li>How can we help the affected community?</li>
+                    <li>What would rebuild trust most effectively?</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Trade-off Philosophy</h3>
+                <p>Prioritize community trust and relationships over short-term costs. Willing to exceed legal requirements if it demonstrates genuine care for neighbors and environment.</p>
+            </div>
+            
+            <div class="section">
+                <h3>Historical Approach</h3>
+                <p>Known for proactive community engagement, environmental initiatives beyond compliance, and transparent communication during both good times and challenges.</p>
+            </div>
+            
+            <div class="crisis-questions">
+                <h4>Crisis Decision Filters:</h4>
+                <ul>
+                    <li>How does this impact our neighbors' quality of life?</li>
+                    <li>Are we being transparent and honest?</li>
+                    <li>What can we do to help those affected?</li>
+                    <li>How do we rebuild community trust?</li>
+                    <li>Are we exceeding expectations for responsibility?</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Team 4: Innovation Chemical Solutions -->
+        <div class="culture-card innovation-solutions">
+            <h2>🔬 Innovation Chemical Solutions</h2>
+            <div class="company-motto">"Technology and Transparency Lead the Way"</div>
+            
+            <div class="section">
+                <h3>Core Values</h3>
+                <ul class="values-list">
+                    <li><strong>Data-Driven Decisions:</strong> Let science and evidence guide us</li>
+                    <li><strong>Technological Excellence:</strong> Use best available technology</li>
+                    <li><strong>Continuous Improvement:</strong> Learn and evolve from every situation</li>
+                    <li><strong>Innovation Leadership:</strong> Pioneer better ways of doing business</li>
+                    <li><strong>Radical Transparency:</strong> Share information openly and honestly</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Decision Framework</h3>
+                <div class="decision-framework">
+                    "What does the data tell us is the best solution?"
+                </div>
+                <p><strong>Primary Question:</strong> What does the scientific evidence suggest is the optimal approach?</p>
+                <p><strong>Secondary Questions:</strong></p>
+                <ul>
+                    <li>What technology can we deploy to solve this?</li>
+                    <li>How can we turn this crisis into learning opportunity?</li>
+                    <li>What innovative approach haven't others tried?</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Trade-off Philosophy</h3>
+                <p>Invest in technology and systems that provide optimal outcomes for all stakeholders. Willing to spend more upfront for innovative solutions that prevent future problems.</p>
+            </div>
+            
+            <div class="section">
+                <h3>Historical Approach</h3>
+                <p>Known for using cutting-edge monitoring systems, implementing innovative safety technologies, and sharing learnings with the entire industry to advance best practices.</p>
+            </div>
+            
+            <div class="crisis-questions">
+                <h4>Crisis Decision Filters:</h4>
+                <ul>
+                    <li>What does the real-time data show?</li>
+                    <li>What technology can help us respond better?</li>
+                    <li>How can we be completely transparent?</li>
+                    <li>What can we learn to prevent this in the future?</li>
+                    <li>How can we innovate our way out of this crisis?</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Instructions Page -->
+    <div style="page-break-before: always; max-width: 800px; margin: 40px auto; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        <h2 style="text-align: center; color: #2c3e50; margin-bottom: 30px;">How to Use Your Company Culture Card</h2>
+        
+        <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3 style="color: #e74c3c;">During the Crisis Simulation:</h3>
+            <ol style="line-height: 1.8;">
+                <li><strong>Stay in Character:</strong> Make decisions that align with your company's values and culture</li>
+                <li><strong>Use the Decision Framework:</strong> Ask your company's primary question for each major decision</li>
+                <li><strong>Apply the Crisis Filters:</strong> Run important decisions through your company's filter questions</li>
+                <li><strong>Consider Trade-offs:</strong> Remember what your company is willing to sacrifice for its priorities</li>
+                <li><strong>Reference Historical Approach:</strong> How has your company handled similar situations?</li>
+            </ol>
+        </div>
+        
+        <div style="background: #e8f5e8; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3 style="color: #27ae60;">Team Roles Within Each Culture:</h3>
+            <p><strong>Plant Manager:</strong> Ensures decisions align with company culture and values</p>
+            <p><strong>Safety Director:</strong> Interprets safety priorities through your culture lens</p>
+            <p><strong>Operations Manager:</strong> Balances operational needs with cultural priorities</p>
+            <p><strong>Communications Director:</strong> Messages reflect company values and culture</p>
+            <p><strong>Legal Counsel:</strong> Advises on risks while respecting cultural priorities</p>
+            <p><strong>HR Director:</strong> Considers employee impact through cultural framework</p>
+        </div>
+        
+        <div style="background: #fff3cd; padding: 20px; border-radius: 8px;">
+            <h3 style="color: #856404;">Remember:</h3>
+            <ul style="line-height: 1.6;">
+                <li>Different companies will make different decisions in the same crisis</li>
+                <li>There is no single "right" answer - culture matters</li>
+                <li>Your decisions should be consistent with your stated values</li>
+                <li>Be prepared to defend your choices based on your company culture</li>
+                <li>Consider how other stakeholders will perceive your culture-based decisions</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
